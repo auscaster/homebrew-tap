@@ -5,23 +5,23 @@ class Ugt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-darwin-arm64"
-      sha256 "d1326d290014a607d060c3b623bada51ee35119cb74fc423e06049c5e8c8ddea"
+      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-darwin-arm64"
+      sha256 "289d1010d47113a1dc1f8b5c1f65e145532bae26fa451191cfeff42da42d5575"
     end
     on_intel do
-      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-darwin-amd64"
-      sha256 "9b14ae767b2972a05d71be21ace9c6ffcafacbc93f9fe00da29b0b66d8c54f7f"
+      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-darwin-amd64"
+      sha256 "a813385115c9ec497d60d543982c2078f392839da5913352a117d4faa3585135"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-linux-arm64"
-      sha256 "c85516b314114307742a59319f553d3bc31f7fe3341a4ef3e23389dadaa4f4b7"
+      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-linux-arm64"
+      sha256 "0f9461907829650e96d8d54ed44d75f8a15363626c277a50531aa8450288fc75"
     end
     on_intel do
-      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-linux-amd64"
-      sha256 "a4391e5d7ced8a274790b36f1c40b99016daa41f1595bf7bc50e813d2a82af82"
+      url "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-linux-amd64"
+      sha256 "5dd399621761672c8b18378cc2d6434a532e4b720f60f10f08636d5a539861d1"
     end
   end
 
