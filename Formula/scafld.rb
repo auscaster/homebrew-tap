@@ -1,26 +1,26 @@
 class Scafld < Formula
   desc "Deterministic protocol for multi-phase agent work"
   homepage "https://auscaster.com/scafld"
-  version "2.5.13"
+  version "2.5.14"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/auscaster/scafld/releases/download/v2.5.13/scafld_2.5.13_darwin_arm64"
-      sha256 "2de7814d5cd49e0d39dbb3db5e54890f1d294cb8f3e590e8d367979c58936009"
+      url "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_darwin_arm64"
+      sha256 "9092f40713809a0939f66c3974ff36ae93127e514f7f8ca2c9a955df33fc64e9"
     else
-      url "https://github.com/auscaster/scafld/releases/download/v2.5.13/scafld_2.5.13_darwin_amd64"
-      sha256 "87f6c08eba8093d7901ea4ec70d492e7f899f3b8ef6c0f2adad44ffe8995b662"
+      url "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_darwin_amd64"
+      sha256 "4839f4e83e48bba5760c5c30ee1de21dad708df781f9b0cf615ec16d9eca0164"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/auscaster/scafld/releases/download/v2.5.13/scafld_2.5.13_linux_arm64"
-      sha256 "d76d9bc9306b74b64f25da880bcb4da64b547ec27a928bbd37a56799f73d7239"
+      url "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_linux_arm64"
+      sha256 "2dee614db86d22df07bd49eec792722fd0237aeef02e4adffdde14ba9b3cc993"
     else
-      url "https://github.com/auscaster/scafld/releases/download/v2.5.13/scafld_2.5.13_linux_amd64"
-      sha256 "b75704659022936f20f40120db7b07f8b92bbdac627fa8113c17aef6c2616d99"
+      url "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_linux_amd64"
+      sha256 "499c21a67262a357ec10daf224280df6314bde3e953dd262036e33b99cfb51a2"
     end
   end
 
